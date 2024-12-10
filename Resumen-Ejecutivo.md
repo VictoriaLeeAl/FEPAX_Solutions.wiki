@@ -1,3 +1,4 @@
+# Descripción
 Este sistema gestiona el control de inventario y ventas para FEPAX SOLUTIONS, una empresa de ferretería, electrónica y herramientas. Proporciona las siguientes funcionalidades:
 
 * Agregar productos
