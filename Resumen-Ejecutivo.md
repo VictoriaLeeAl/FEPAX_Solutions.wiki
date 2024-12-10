@@ -25,16 +25,16 @@ Este sistema simplifica la gestión del inventario y ventas mediante una interfa
 3. CONTROLADOR:
 * Validación, control de flujo y llamadas a operaciones del modelo.
 
-## CLIENTE
+### CLIENTE
 * Permite acceso desde navegadores.
 * Realiza solicitudes HTTP al servidor.
 
-## SERVIDOR
+### ## SERVIDOR
 * Procesar solicitudes CRUD.
 * Enviar reportes y datos al cliente.
 * Gestionar seguridad y autenticación.
 
-BASE DE DATOS
+### BASE DE DATOS
 * Almacenar los datos de inventarios, usuarios y ventas.
 * Asegurar la integridad de los datos mediante claves foráneas.
 * Optimizar la recuperación de datos con índices y consultas SQL.
