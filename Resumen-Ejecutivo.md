@@ -29,7 +29,7 @@ Este sistema simplifica la gestión del inventario y ventas mediante una interfa
 * Permite acceso desde navegadores.
 * Realiza solicitudes HTTP al servidor.
 
-### ## SERVIDOR
+### SERVIDOR
 * Procesar solicitudes CRUD.
 * Enviar reportes y datos al cliente.
 * Gestionar seguridad y autenticación.
